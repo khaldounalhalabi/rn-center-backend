@@ -1,7 +1,7 @@
 # ============================
 # PHP 8.2 + FrankenPHP + Octane
 # ============================
-FROM dunglas/frankenphp:1.7.0-php8.2-alpine
+FROM dunglas/frankenphp:1-php8.2-alpine
 
 # ----------------------------
 # System tools (not PHP extensions)
